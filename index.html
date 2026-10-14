@@ -13,11 +13,12 @@
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f7f4ee,#171614);--surface:light-dark(#fffdf8,#211f1c);--surface2:light-dark(#f1ece2,#2b2824);--text:light-dark(#24211d,#f3efe8);--muted:light-dark(#6f675c,#b8afa2);--border:light-dark(#ded6ca,#403b34);--accent:light-dark(#8a4f2b,#d9905e);--accent2:light-dark(#365f4b,#78a88f);--danger:light-dark(#a13b32,#e07b70)}
 *{box-sizing:border-box}html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}#app{min-height:100vh;background:var(--bg)}
-main{max-width:900px;margin:0 auto;padding:28px 18px 40px}.hero{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;margin-bottom:22px}.eyebrow{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}h1{font-family:Georgia,serif;font-size:clamp(30px,5vw,48px);line-height:1;margin:5px 0 8px}.sub{color:var(--muted);max-width:650px;line-height:1.5}.badge{padding:9px 12px;border:1px solid var(--border);border-radius:999px;font-size:12px;font-weight:700;white-space:nowrap;background:var(--surface)}
-.panel{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:18px;margin-bottom:14px}.panel h2{font-size:16px;margin:0 0 14px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.field{min-width:0}.field label{display:flex;justify-content:space-between;gap:10px;font-size:13px;font-weight:750;margin-bottom:7px}.hint{font-weight:500;color:var(--muted)}input,select,button{font:inherit}input,select{width:100%;border:1px solid var(--border);background:var(--surface2);color:var(--text);border-radius:11px;padding:12px 13px;font-size:16px;outline:none}input:focus,select:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 18%,transparent)}
+main{max-width:820px;margin:0 auto;padding:22px 15px 34px}.hero{display:flex;justify-content:space-between;gap:16px;align-items:flex-end;margin-bottom:16px}.eyebrow{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}h1{font-family:Georgia,serif;font-size:clamp(29px,5vw,43px);line-height:1;margin:5px 0 8px}.sub{color:var(--muted);max-width:600px;line-height:1.45}.badge{padding:8px 11px;border:1px solid var(--border);border-radius:999px;font-size:12px;font-weight:700;white-space:nowrap;background:var(--surface)}
+.panel{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:16px;margin-bottom:11px}.panel h2{font-size:16px;margin:0 0 11px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.field{min-width:0}.field label{display:flex;justify-content:space-between;gap:10px;font-size:13px;font-weight:750;margin-bottom:6px}.hint{font-weight:500;color:var(--muted)}input,select,button{font:inherit}input,select{width:100%;border:1px solid var(--border);background:var(--surface2);color:var(--text);border-radius:10px;padding:11px 12px;font-size:16px;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 18%,transparent)}
 .quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}.quick button,.action,.mode button{border:1px solid var(--border);background:var(--surface2);color:var(--text);padding:10px 13px;border-radius:10px;cursor:pointer;font-weight:700}.quick button:hover,.action:hover,.mode button:hover{border-color:var(--accent)}.mode{display:grid;grid-template-columns:1fr 1fr;gap:10px}.mode button{padding:13px;text-align:left}.mode button.active{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--surface2))}.mode button strong{display:block}.mode button span{display:block;color:var(--muted);font-size:12px;font-weight:500;margin-top:3px}.advanced{display:none}.advanced.show{display:block}
-.results{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.result{border:1px solid var(--border);background:var(--surface2);border-radius:14px;padding:14px}.result .label{font-size:12px;color:var(--muted);font-weight:800;text-transform:uppercase;letter-spacing:.05em}.result .value{font-size:clamp(24px,4vw,34px);font-weight:850;margin-top:5px}.result .unit{font-size:12px;color:var(--muted)}.primary{border-color:color-mix(in srgb,var(--accent) 55%,var(--border));background:color-mix(in srgb,var(--accent) 9%,var(--surface2))}.formula{display:grid;grid-template-columns:1fr 1fr;gap:10px}.formula div{padding:11px 12px;border-left:3px solid var(--accent);background:var(--surface2);border-radius:8px;font-size:13px}.formula strong{display:block;font-size:12px;margin-bottom:3px}.note{color:var(--muted);font-size:12px;line-height:1.5}.footer{display:flex;justify-content:space-between;gap:12px;align-items:center}.reset{color:var(--muted);background:transparent;border:0;cursor:pointer;text-decoration:underline;padding:8px}.warn{color:var(--danger);font-size:12px;margin-top:8px;display:none}
+.results{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.result{border:1px solid var(--border);background:var(--surface2);border-radius:12px;padding:12px}.result .label{font-size:11px;color:var(--muted);font-weight:800;text-transform:uppercase;letter-spacing:.04em}.result .value{font-size:clamp(23px,4vw,31px);font-weight:850;margin-top:4px}.result .unit{font-size:12px;color:var(--muted)}.primary{border-color:color-mix(in srgb,var(--accent) 45%,var(--border));background:color-mix(in srgb,var(--accent) 7%,var(--surface2))}.formula{display:grid;grid-template-columns:1fr 1fr;gap:8px}.formula div{padding:10px 11px;border-left:3px solid var(--accent);background:var(--surface2);border-radius:8px;font-size:13px}.formula strong{display:block;font-size:12px;margin-bottom:3px}.note{color:var(--muted);font-size:12px;line-height:1.5}.footer{display:flex;justify-content:space-between;gap:12px;align-items:center}.reset{color:var(--muted);background:transparent;border:0;cursor:pointer;text-decoration:underline;padding:8px}.warn{color:var(--danger);font-size:12px;margin-top:8px;display:none}
 .scoreGrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,360px);gap:18px;align-items:start}.scoreSelect{margin-bottom:10px}.scoreInfo{padding:13px 14px;background:var(--surface2);border-radius:12px;border:1px solid var(--border)}.scoreInfo strong{display:block;margin-bottom:4px}.scoreDiagram{display:flex;justify-content:center;align-items:center;width:100%;min-width:0;min-height:280px;background:var(--surface2);border:1px solid var(--border);border-radius:16px;padding:14px;overflow:hidden}.scoreDiagram svg{display:block;width:100%;max-width:330px;height:auto;flex:none}.scoreHint{margin:10px 0 0}.scoreActions{display:flex;gap:8px;margin-top:12px}.scoreActions button{flex:1;border:1px solid var(--border);background:var(--surface2);color:var(--text);padding:11px 13px;border-radius:10px;cursor:pointer;font-weight:750}.scoreActions button:hover{border-color:var(--accent)}.cut{fill:none;stroke:var(--accent);stroke-width:7;stroke-linecap:round;stroke-linejoin:round}.cutFine{fill:none;stroke:var(--accent2);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.loaf{fill:color-mix(in srgb,var(--accent) 10%,var(--surface));stroke:var(--border);stroke-width:3}
+.bakeRecords{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:12px}.bakeCard{border:1px solid var(--border);border-radius:12px;padding:11px;background:var(--surface2);min-width:0}.bakeCard img{width:100%;max-height:220px;object-fit:cover;border-radius:9px;display:block;margin-bottom:8px}.bakeCard h3{font-size:15px;margin:0 0 6px}.bakeCard p{font-size:13px;line-height:1.45;white-space:pre-wrap;overflow-wrap:anywhere;margin:5px 0}.bakeCard button{margin-top:8px}.recordForm{display:grid;gap:11px}.recordForm textarea{width:100%;min-height:76px;resize:vertical;border:1px solid var(--border);background:var(--surface2);color:var(--text);border-radius:10px;padding:11px 12px;font:inherit;font-size:15px}.recordForm input[type=file]{font-size:14px}.recordForm .action{justify-self:start}.recordStatus{font-size:12px;color:var(--muted);margin:0}
 @media(max-width:700px){.hero{display:block}.badge{display:inline-block;margin-top:12px}.results{grid-template-columns:repeat(2,minmax(0,1fr))}.formula{grid-template-columns:1fr}.scoreGrid{grid-template-columns:1fr}.scoreDiagram{min-height:260px;margin-top:2px}.scoreDiagram svg{max-width:300px}}@media(max-width:500px){.grid{grid-template-columns:1fr}main{padding:22px 13px 32px}.scoreDiagram{min-height:240px;padding:10px}.scoreDiagram svg{max-width:280px}}
 </style>
 </head>
@@ -25,14 +26,14 @@ main{max-width:900px;margin:0 auto;padding:28px 18px 40px}.hero{display:flex;jus
 <div id="app"><main>
 <section class="hero"><div><div class="eyebrow">🐘 Chaos Kitchen</div><h1>Chaos Sourdough Calculator</h1><div class="sub">Named for the starter that makes every bake an adventure. Enter the dough you want to make and let Chaos handle the math.</div></div><div class="badge">🍞 All weights in grams</div></section>
 <section class="panel">
-<h2>Choose a recipe and dough size</h2>
+<h2>Pick your bake</h2>
 <div class="grid">
-<div class="field"><label for="recipe">Recipe <span class="hint">Custom shows all options</span></label><select id="recipe"><option value="none">Custom recipe</option><option value="country">Country sourdough</option><option value="wholeWheat">Whole wheat sourdough</option><option value="rye">Rye sourdough</option><option value="sandwich">Soft sandwich sourdough</option><option value="jalapenoCheddar">Jalapeño cheddar sourdough</option><option value="cinnamonRoll">Cinnamon rolls</option><option value="chocolateChip">Chocolate chip sourdough</option><option value="cranberryWalnut">Cranberry walnut sourdough</option><option value="oliveRosemary">Olive rosemary sourdough</option><option value="garlicParmesan">Garlic parmesan sourdough</option></select></div>
+<div class="field"><label for="recipe">Recipe</label><select id="recipe"><option value="country">Country sourdough</option><option value="wholeWheat">Whole wheat sourdough</option><option value="rye">Rye sourdough</option><option value="sandwich">Soft sandwich sourdough</option><option value="jalapenoCheddar">Jalapeño cheddar sourdough</option><option value="cinnamonRoll">Cinnamon rolls</option><option value="chocolateChip">Chocolate chip sourdough</option><option value="cranberryWalnut">Cranberry walnut sourdough</option><option value="oliveRosemary">Olive rosemary sourdough</option><option value="garlicParmesan">Garlic parmesan sourdough</option><option value="none">Custom recipe</option></select></div>
 <div class="field"><label for="doughSize">Dough size</label><select id="doughSize"><option value="500">Mini loaf • 500 g</option><option value="1000" selected>1 regular loaf • 1,000 g</option><option value="2000">2 regular loaves • 2,000 g</option><option value="custom">Custom size</option></select></div>
 </div>
 </section>
 <section class="panel advanced" id="advancedSettings">
-<h2>Customize your dough</h2>
+<h2>Recipe settings</h2>
 <div class="grid">
 <div class="field" id="customDoughField"><label for="dough">Finished dough weight <span class="hint">250–5,000 g</span></label><input id="dough" type="number" min="250" max="5000" step="1" value="1000"></div>
 <div class="field"><label for="hydration">Hydration <span class="hint">50–100%</span></label><input id="hydration" type="number" min="50" max="100" step="0.5" value="70"></div>
@@ -44,7 +45,7 @@ main{max-width:900px;margin:0 auto;padding:28px 18px 40px}.hero{display:flex;jus
 <div id="warn" class="warn"></div>
 </section>
 <section class="panel" id="inclusionsPanel">
-<h2>Inclusions <span class="hint">optional</span></h2>
+<h2>Mix-ins <span class="hint">optional extras</span></h2>
 <div class="grid">
 <div class="field"><label>Ingredient 1</label><select id="inclusionType1"><option value="none">None</option><option value="freshJalapeno">Fresh jalapeño</option><option value="cheddar">Cheddar cheese</option><option value="creamCheese">Cream cheese</option><option value="freshFruit">Fresh fruit</option><option value="driedFruit">Dried fruit</option><option value="nuts">Nuts</option><option value="seeds">Seeds</option><option value="chocolate">Chocolate</option><option value="herbs">Fresh herbs</option><option value="olives">Olives</option><option value="roastedGarlic">Roasted garlic</option></select></div>
 <div class="field"><label for="inclusionPct1">Amount <span class="hint">% of flour</span></label><input id="inclusionPct1" type="number" min="0" max="100" step="1" value="0"></div>
@@ -56,26 +57,36 @@ main{max-width:900px;margin:0 auto;padding:28px 18px 40px}.hero{display:flex;jus
 <p class="note">Moisture is estimated automatically from the ingredient type and is included in the water calculation.</p>
 </section>
 <section class="panel">
-<h2>Weigh these ingredients</h2>
+<h2>Your ingredient checklist</h2>
 <div class="results">
 <div class="result primary"><div class="label">Flour to add</div><div id="flour" class="value">—</div><div class="unit">grams</div></div>
 <div class="result primary"><div class="label">Water to add</div><div id="water" class="value">—</div><div class="unit">grams</div></div>
 <div class="result primary"><div class="label">Starter to add</div><div id="starterOut" class="value">—</div><div class="unit">grams</div></div>
 <div class="result primary"><div class="label">Salt to add</div><div id="saltOut" class="value">—</div><div class="unit">grams</div></div>
-<div class="result primary"><div class="label">Chaos seed</div><div id="chaosSeed" class="value">—</div><div class="unit">grams • 1 part</div></div>
-<div class="result primary"><div class="label">Chaos water</div><div id="chaosWater" class="value">—</div><div class="unit">grams • 6 parts</div></div>
-<div class="result primary"><div class="label">Chaos flour</div><div id="chaosFlour" class="value">—</div><div class="unit">grams • 10 parts</div></div>
+<div class="result primary"><div class="label">Starter seed</div><div id="chaosSeed" class="value">—</div><div class="unit">grams</div></div>
+<div class="result primary"><div class="label">Starter water</div><div id="chaosWater" class="value">—</div><div class="unit">grams</div></div>
+<div class="result primary"><div class="label">Starter flour</div><div id="chaosFlour" class="value">—</div><div class="unit">grams</div></div>
 <div class="result primary" id="inclusionResult1"><div class="label">Inclusion 1</div><div id="inclusionOut1" class="value">—</div><div id="inclusionLabel1" class="unit">grams</div></div>
 <div class="result primary" id="inclusionResult2"><div class="label">Inclusion 2</div><div id="inclusionOut2" class="value">—</div><div id="inclusionLabel2" class="unit">grams</div></div>
 <div class="result primary" id="inclusionResult3"><div class="label">Inclusion 3</div><div id="inclusionOut3" class="value">—</div><div id="inclusionLabel3" class="unit">grams</div></div>
 </div>
 </section>
 <section class="panel">
-<h2>Scoring pattern ideas</h2>
+<h2>Make it fancy <span class="hint">scoring ideas</span></h2>
 <div class="scoreGrid"><div><div class="field scoreSelect"><label for="scorePattern">Pattern style</label><select id="scorePattern"><option value="random">Surprise me</option><option value="classic">Classic single slash</option><option value="crosshatch">Crosshatch</option><option value="leaf">Leaf / wheat</option><option value="box">Box frame</option><option value="star">Starburst</option><option value="crescent">Crescent</option><option value="fern">Fern frond</option><option value="rosette">Rosette</option><option value="mandala">Mandala</option><option value="lattice">Decorative lattice</option><option value="feather">Feather plume</option><option value="vine">Vine scroll</option><option value="elephant">Elephant silhouette</option><option value="elephantEar">Elephant ear fan</option><option value="elephantTrail">Elephant trail</option><option value="elephantCrown">Elephant crown</option><option value="elephantTrunk">Elephant trunk curl</option><option value="elephantBloom">Elephant bloom</option><option value="elephantParade">Elephant parade</option><option value="elephantHeart">Elephant heart</option><option value="elephantFootprints">Elephant footprints</option><option value="elephantSunrise">Elephant sunrise</option></select></div><div class="scoreInfo"><strong id="scoreTitle">Random scoring idea</strong><span id="scoreDescription" class="note">Generate a new pattern until she finds one she likes.</span></div><div class="scoreActions"><button type="button" id="newScore">Generate another</button><button type="button" id="randomizeScore">Surprise me</button></div><p class="note scoreHint">Each generated pattern is a practical scoring idea shown from above. Use a sharp lame or scoring blade just before baking.</p></div><div id="scoreDiagram" class="scoreDiagram" aria-label="Sourdough scoring pattern diagram"></div></div>
 </section>
-<section class="panel">
-<h2>What the calculator is doing</h2>
+<section class="panel" id="bakeJournal">
+<h2>Loaf diary <span class="hint">your bread memories</span></h2>
+<p class="note">Keep a photo and notes for each bake. Saved only in this browser on this device.</p>
+<form id="bakeRecordForm" class="recordForm">
+<div class="grid"><div class="field"><label for="bakeDate">Bake date</label><input id="bakeDate" type="date" required></div><div class="field"><label for="bakeName">Loaf name</label><input id="bakeName" type="text" placeholder="e.g. Jalapeño cheddar" required></div></div>
+<div class="field"><label for="bakePhoto">Finished loaf photo</label><input id="bakePhoto" type="file" accept="image/*" capture="environment"><p class="note">Choose a photo or take one with your phone camera.</p></div>
+<div class="field"><label for="bakeIngredients">What was it made with?</label><textarea id="bakeIngredients" placeholder="Flour types, hydration, starter amount, inclusions, recipe changes…" required></textarea></div>
+<div class="field"><label for="bakeOutcome">Outcome and notes</label><textarea id="bakeOutcome" placeholder="Crust, crumb, rise, flavor, bake time, what to change next time…" required></textarea></div>
+<button class="action" type="submit">Save this loaf</button><p id="bakeRecordStatus" class="recordStatus" role="status"></p>
+</form><div id="bakeRecords" class="bakeRecords" aria-live="polite"></div>
+</section>
+<details class="panel" id="mathDetails"><summary style="font-weight:800;cursor:pointer">Behind the bread math</summary>
 <div class="formula">
 <div><strong>Total flour</strong><span id="totalFlour">—</span> g</div>
 <div><strong>Total water</strong><span id="totalWater">—</span> g</div>
@@ -87,9 +98,9 @@ main{max-width:900px;margin:0 auto;padding:28px 18px 40px}.hero{display:flex;jus
 <div><strong>Estimated inclusion moisture</strong><span id="inclusionMoistureUsed">—</span> %</div>
 </div>
 <p class="note" id="note">The starter contribution is subtracted from the flour and water you add to the bowl. Chaos is built at 1:6:10 (seed:water:flour); the build itself is treated as approximately 60% hydration for dough math.</p>
-</section>
-<section class="panel footer"><div class="note">Tip: if your starter is 100% hydration, 100 g starter contains approximately 50 g flour and 50 g water.</div><button id="reset" class="reset" type="button">Reset</button></section>
-<section class="panel" id="installHelp"><h2>Use it like an app</h2><p class="note">Once this calculator is hosted at a secure web address, add it to your phone's Home Screen for a standalone kitchen app experience.</p><button id="installButton" class="action" type="button" style="display:none">Install calculator</button></section>
+</details>
+<section class="panel footer"><div class="note">Need a fresh start? Reset the calculator to its defaults.</div><button id="reset" class="reset" type="button">Reset</button></section>
+<section class="panel" id="installHelp"><h2>Take Chaos to your kitchen</h2><p class="note">Add the calculator to your phone's Home Screen for quick access.</p><button id="installButton" class="action" type="button" style="display:none">Install calculator</button></section>
 </main></div>
 <script>
 (function(){
@@ -107,8 +118,9 @@ function inclusionData(){return [1,2,3].map(n=>{const t=el('inclusionType'+n).va
 function calc(){
  const D=num('dough',250,5000), H=num('hydration',50,100)/100, P=num('starter',0,40)/100, SH=0.60, S=num('salt',0,4)/100;
  const incs=inclusionData(), I=incs.reduce((a,x)=>a+x.p,0);
- // D = flour + water + salt + inclusions = F + H*F + S*F + I*F
- const F=D/(1+H+S+I);
+ // Finished dough mass counts inclusion moisture once: flour + target water + salt + inclusions - their water already counted in target hydration.
+ const inclusionWaterFraction=incs.reduce((a,x)=>a+x.p*x.w/100,0);
+ const F=D/(1+H+S+I-inclusionWaterFraction);
  const starter=F*P;
  const starterFlour=starter/(1+SH);
  const starterWater=starter-starterFlour;
@@ -119,7 +131,7 @@ function calc(){
  const water=H*F-starterWater;
  const salt=F*S;
  const inclusion=F*I;
- const inclusionWater=incs.reduce((a,x)=>a+(F*x.p*x.w),0);
+ const inclusionWater=F*inclusionWaterFraction;
  incs.forEach((x,i)=>{el('inclusionOut'+(i+1)).textContent=(F*x.p).toFixed(1);el('inclusionLabel'+(i+1)).textContent=names[x.t]+' • grams'});
  const waterToAdd=Math.max(0,water-inclusionWater);
  [['flour',flour],['water',waterToAdd],['starterOut',starter],['saltOut',salt],['chaosSeed',chaosSeed],['chaosWater',chaosWater],['chaosFlour',chaosFlour],['totalFlour',F],['totalWater',H*F],['starterFlour',starterFlour],['starterWater',starterWater],['totalInclusion',inclusion],['inclusionWater',inclusionWater],['inclusionMoistureUsed',inclusion?inclusionWater/inclusion*100:0]].forEach(([id,v])=>el(id).textContent=v.toFixed(1));
@@ -127,23 +139,33 @@ function calc(){
  const err=Math.abs(actual-D);
  el('warn').style.display=err>0.1?'block':'none';
  el('warn').textContent=err>0.1?'Calculation check: ingredient total differs from target by '+err.toFixed(1)+' g.':' ';
- el('note').textContent='Chaos build: '+chaosSeed.toFixed(1)+' g existing starter + '+chaosWater.toFixed(1)+' g water + '+chaosFlour.toFixed(1)+' g flour = '+starter.toFixed(1)+' g starter. Each inclusion is calculated separately, so ingredients with different moisture levels contribute the appropriate amount of water.';
+ el('note').textContent='Chaos build: '+chaosSeed.toFixed(1)+' g seed + '+chaosWater.toFixed(1)+' g water + '+chaosFlour.toFixed(1)+' g flour = '+starter.toFixed(1)+' g starter. Mix-in moisture is estimated and counted toward dough hydration; actual moisture varies by ingredient.';
 }
 ids.forEach(id=>el(id).addEventListener('input',calc));
+['inclusionType1','inclusionType2','inclusionType3'].forEach(id=>el(id).addEventListener('change',calc));
 const recipes={country:{dough:1000,hydration:72,starter:20,salt:2},wholeWheat:{dough:1000,hydration:78,starter:20,salt:2},rye:{dough:1000,hydration:80,starter:25,salt:2},sandwich:{dough:1000,hydration:68,starter:20,salt:2},jalapenoCheddar:{dough:1000,hydration:70,starter:20,salt:2,incs:[['freshJalapeno',15],['cheddar',15]]},cinnamonRoll:{dough:1000,hydration:58,starter:20,salt:1.5,incs:[['none',0]]},chocolateChip:{dough:1000,hydration:68,starter:20,salt:2,incs:[['chocolate',20]]},cranberryWalnut:{dough:1000,hydration:70,starter:20,salt:2,incs:[['driedFruit',20],['nuts',15]]},oliveRosemary:{dough:1000,hydration:68,starter:20,salt:2,incs:[['olives',20],['herbs',2]]},garlicParmesan:{dough:1000,hydration:68,starter:20,salt:2,incs:[['roastedGarlic',12],['cheddar',15]]}};
-function updateSize(){const size=el('doughSize').value;const custom=size==='custom';el('customDoughField').style.display=custom?'block':'none';if(!custom)el('dough').value=size;calc()}
+function updateSize(){const size=el('doughSize').value;const custom=size==='custom';el('customDoughField').style.display=custom?'block':'none';if(custom)el('advancedSettings').classList.add('show');else{el('dough').value=size;if(el('recipe').value!=='none')el('advancedSettings').classList.remove('show')}calc()}
 function updateInclusions(){const custom=el('recipe').value==='none',r=recipes[el('recipe').value],incs=custom?3:((r&&r.incs)||[]).filter(x=>x[0]!=='none'&&x[1]>0).length,hasIncs=custom||incs>0;el('inclusionsPanel').style.display=hasIncs?'block':'none';[1,2,3].forEach(n=>el('inclusionResult'+n).style.display=custom||n<=incs?'block':'none')}
+const bakeStorageKey='chaosSourdoughBakeRecordsV1';
+function getBakeRecords(){try{return JSON.parse(localStorage.getItem(bakeStorageKey)||'[]')}catch(e){return []}}
+function renderBakeRecords(){const list=el('bakeRecords'),records=getBakeRecords();list.innerHTML='';if(!records.length){list.innerHTML='<p class="note">No loaf records yet. Save your first finished bake above.</p>';return}records.sort((a,b)=>b.date.localeCompare(a.date));records.forEach(record=>{const card=document.createElement('article');card.className='bakeCard';if(record.photo){const img=document.createElement('img');img.src=record.photo;img.alt='Finished loaf: '+record.name;card.appendChild(img)}const title=document.createElement('h3');title.textContent=record.name+' · '+record.date;card.appendChild(title);[['Made with',record.ingredients],['Outcome',record.outcome]].forEach(([label,value])=>{const p=document.createElement('p');const strong=document.createElement('strong');strong.textContent=label+': ';p.appendChild(strong);p.appendChild(document.createTextNode(value));card.appendChild(p)});const del=document.createElement('button');del.type='button';del.className='reset';del.textContent='Delete record';del.addEventListener('click',()=>{if(confirm('Delete this loaf record?')){localStorage.setItem(bakeStorageKey,JSON.stringify(getBakeRecords().filter(x=>x.id!==record.id)));renderBakeRecords()}});card.appendChild(del);list.appendChild(card)})}
+function compressBakePhoto(file){return new Promise((resolve,reject)=>{if(!file)return resolve('');if(!file.type.startsWith('image/'))return reject(new Error('Please choose an image file.'));const reader=new FileReader();reader.onerror=()=>reject(new Error('Could not read that photo.'));reader.onload=()=>{const img=new Image();img.onerror=()=>reject(new Error('Could not open that photo.'));img.onload=()=>{const scale=Math.min(1,1000/Math.max(img.width,img.height)),canvas=document.createElement('canvas');canvas.width=Math.max(1,Math.round(img.width*scale));canvas.height=Math.max(1,Math.round(img.height*scale));canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height);resolve(canvas.toDataURL('image/jpeg',0.78))};img.src=reader.result};reader.readAsDataURL(file)})}
+el('bakeDate').value=new Date().toLocaleDateString('en-CA');
+el('bakeRecordForm').addEventListener('submit',async event=>{event.preventDefault();const status=el('bakeRecordStatus'),submit=el('bakeRecordForm').querySelector('button[type="submit"]');status.textContent='Saving record…';submit.disabled=true;try{const photo=await compressBakePhoto(el('bakePhoto').files[0]),records=getBakeRecords();records.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2),date:el('bakeDate').value,name:el('bakeName').value.trim(),photo,ingredients:el('bakeIngredients').value.trim(),outcome:el('bakeOutcome').value.trim()});localStorage.setItem(bakeStorageKey,JSON.stringify(records));el('bakeName').value='';el('bakePhoto').value='';el('bakeIngredients').value='';el('bakeOutcome').value='';el('bakeDate').value=new Date().toLocaleDateString('en-CA');status.textContent='Loaf record saved on this device.';renderBakeRecords()}catch(error){status.textContent=error.name==='QuotaExceededError'?'Browser storage is full. Delete older records or choose a smaller photo.':error.message||'Could not save this record.'}finally{submit.disabled=false}});
+renderBakeRecords();
 el('doughSize').addEventListener('change',updateSize);
 el('scorePattern').addEventListener('change',()=>{const key=el('scorePattern').value;if(key==='random'){generateScore()}else{scoreSeed=key;renderScore(key)}});
 el('newScore').addEventListener('click',generateScore);
 el('randomizeScore').addEventListener('click',generateScore);
-el('recipe').addEventListener('change',()=>{const r=recipes[el('recipe').value],custom=el('recipe').value==='none';el('advancedSettings').classList.toggle('show',custom);if(r){['hydration','starter','salt'].forEach(k=>el(k).value=r[k]);[1,2,3].forEach((n,i)=>{const x=(r.incs||[])[i]||['none',0];el('inclusionType'+n).value=x[0];el('inclusionPct'+n).value=x[1];});}updateInclusions();calc()});
-document.querySelectorAll('[data-preset]').forEach(b=>b.addEventListener('click',()=>{const p=b.dataset.preset;const sets={classic:[1000,70,20,2],soft:[1000,80,20,2],lean:[750,68,15,2]};[el('dough').value,el('hydration').value,el('starter').value,el('salt').value]=sets[p];el('starterHyd').value=60;calc()}));
-el('reset').addEventListener('click',()=>{el('dough').value=1000;el('hydration').value=70;el('starter').value=20;el('starterHyd').value=60;el('salt').value=2;[1,2,3].forEach(n=>{el('inclusionType'+n).value='none';el('inclusionPct'+n).value=0;});el('recipe').value='none';calc()});
+el('recipe').addEventListener('change',()=>{const r=recipes[el('recipe').value],custom=el('recipe').value==='none',customSize=el('doughSize').value==='custom';el('advancedSettings').classList.toggle('show',custom||customSize);el('customDoughField').style.display=customSize?'block':'none';if(r){['hydration','starter','salt'].forEach(k=>el(k).value=r[k]);[1,2,3].forEach((n,i)=>{const x=(r.incs||[])[i]||['none',0];el('inclusionType'+n).value=x[0];el('inclusionPct'+n).value=x[1];});}updateInclusions();calc()});
+document.querySelectorAll('[data-preset]').forEach(b=>b.addEventListener('click',()=>{const p=b.dataset.preset;const sets={classic:[1000,70,20,2],soft:[1000,80,20,2],lean:[750,68,15,2]};[el('dough').value,el('hydration').value,el('starter').value,el('salt').value]=sets[p];el('doughSize').value=p==='lean'?'custom':'1000';el('customDoughField').style.display=p==='lean'?'block':'none';el('advancedSettings').classList.add('show');el('starterHyd').value=60;calc()}));
+el('reset').addEventListener('click',()=>{el('dough').value=1000;el('doughSize').value='1000';el('hydration').value=72;el('starter').value=20;el('starterHyd').value=60;el('salt').value=2;[1,2,3].forEach(n=>{el('inclusionType'+n).value='none';el('inclusionPct'+n).value=0;});el('recipe').value='country';el('advancedSettings').classList.remove('show');updateSize();updateInclusions();calc()});
 let deferredInstall=null;
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredInstall=e;el('installButton').style.display='inline-block';});
 el('installButton').addEventListener('click',async()=>{if(!deferredInstall)return;deferredInstall.prompt();await deferredInstall.userChoice;deferredInstall=null;el('installButton').style.display='none';});
-el('advancedSettings').classList.add('show');
+el('advancedSettings').classList.remove('show');
+el('customDoughField').style.display='none';
+el('recipe').value='country';el('hydration').value=72;el('starter').value=20;el('salt').value=2;
 updateInclusions();
 generateScore();
 calc();

@@ -1,14 +1,43 @@
 {
+  "id": "/Sourdough-Mix-Calculator/",
   "name": "Chaos Sourdough Calculator",
   "short_name": "Chaos Sourdough",
-  "start_url": ".",
-  "scope": "./",
+  "description": "A sourdough dough and inclusion calculator.",
+  "start_url": "/Sourdough-Mix-Calculator/",
+  "scope": "/Sourdough-Mix-Calculator/",
   "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait",
   "background_color": "#f7f4ee",
   "theme_color": "#8a4f2b",
-  "description": "A sourdough dough and inclusion calculator.",
+  "prefer_related_applications": false,
   "icons": [
-    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
-    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}
+    {
+      "src": "/Sourdough-Mix-Calculator/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Sourdough-Mix-Calculator/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Sourdough-Mix-Calculator/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/Sourdough-Mix-Calculator/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
